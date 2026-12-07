@@ -82,11 +82,13 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Harshal006-rgb/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/Harshal006-rgb/LeetCode/tree/master/0200-number-of-islands) |
+| [0404-sum-of-left-leaves](https://github.com/Harshal006-rgb/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [1450-delete-leaves-with-a-given-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/1450-delete-leaves-with-a-given-value) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Harshal006-rgb/LeetCode/tree/master/0200-number-of-islands) |
+| [0404-sum-of-left-leaves](https://github.com/Harshal006-rgb/LeetCode/tree/master/0404-sum-of-left-leaves) |
 ## Union-Find
 |  |
 | ------- |
@@ -105,12 +107,14 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Harshal006-rgb/LeetCode/tree/master/0098-validate-binary-search-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Harshal006-rgb/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [1450-delete-leaves-with-a-given-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/1450-delete-leaves-with-a-given-value) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/Harshal006-rgb/LeetCode/tree/master/2306-create-binary-tree-from-descriptions) |
 ## Binary Tree
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Harshal006-rgb/LeetCode/tree/master/0098-validate-binary-search-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Harshal006-rgb/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [1450-delete-leaves-with-a-given-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/1450-delete-leaves-with-a-given-value) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/Harshal006-rgb/LeetCode/tree/master/2306-create-binary-tree-from-descriptions) |
 ## Binary Search Tree
