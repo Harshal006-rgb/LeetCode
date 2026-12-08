@@ -31,6 +31,7 @@
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Harshal006-rgb/LeetCode/tree/master/0043-multiply-strings) |
 | [2696-the-number-of-beautiful-subsets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2696-the-number-of-beautiful-subsets) |
 ## Dynamic Programming
 |  |
@@ -145,5 +146,10 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Harshal006-rgb/LeetCode/tree/master/0043-multiply-strings) |
 | [2195-time-needed-to-buy-tickets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2195-time-needed-to-buy-tickets) |
+## String
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Harshal006-rgb/LeetCode/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
