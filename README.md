@@ -30,6 +30,7 @@
 | [2634-minimum-common-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/2634-minimum-common-value) |
 | [2696-the-number-of-beautiful-subsets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2696-the-number-of-beautiful-subsets) |
 | [2833-count-zero-request-servers](https://github.com/Harshal006-rgb/LeetCode/tree/master/2833-count-zero-request-servers) |
+| [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
 | [3483-alternating-groups-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3483-alternating-groups-ii) |
 ## Hash Table
 |  |
@@ -156,11 +157,13 @@
 | ------- |
 | [0090-subsets-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/0090-subsets-ii) |
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
+| [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
 ## Sliding Window
 |  |
 | ------- |
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
 | [2833-count-zero-request-servers](https://github.com/Harshal006-rgb/LeetCode/tree/master/2833-count-zero-request-servers) |
+| [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
 | [3483-alternating-groups-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3483-alternating-groups-ii) |
 ## Quicksort
 |  |
