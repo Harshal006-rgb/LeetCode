@@ -19,6 +19,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Harshal006-rgb/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0416-partition-equal-subset-sum](https://github.com/Harshal006-rgb/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Harshal006-rgb/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1130-last-stone-weight-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/1130-last-stone-weight-ii) |
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/Harshal006-rgb/LeetCode/tree/master/1605-minimum-number-of-days-to-make-m-bouquets) |
 | [1675-magnetic-force-between-two-balls](https://github.com/Harshal006-rgb/LeetCode/tree/master/1675-magnetic-force-between-two-balls) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/Harshal006-rgb/LeetCode/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
@@ -55,6 +56,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Harshal006-rgb/LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0416-partition-equal-subset-sum](https://github.com/Harshal006-rgb/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Harshal006-rgb/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [1130-last-stone-weight-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/1130-last-stone-weight-ii) |
 | [2696-the-number-of-beautiful-subsets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2696-the-number-of-beautiful-subsets) |
 ## Backtracking
 |  |
@@ -180,8 +182,10 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Harshal006-rgb/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [1130-last-stone-weight-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/1130-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Harshal006-rgb/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [1130-last-stone-weight-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/1130-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
