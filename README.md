@@ -22,6 +22,7 @@
 | [1130-last-stone-weight-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/1130-last-stone-weight-ii) |
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/Harshal006-rgb/LeetCode/tree/master/1605-minimum-number-of-days-to-make-m-bouquets) |
 | [1675-magnetic-force-between-two-balls](https://github.com/Harshal006-rgb/LeetCode/tree/master/1675-magnetic-force-between-two-balls) |
+| [1813-maximum-erasure-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/1813-maximum-erasure-value) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/Harshal006-rgb/LeetCode/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
 | [2195-time-needed-to-buy-tickets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2195-time-needed-to-buy-tickets) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/Harshal006-rgb/LeetCode/tree/master/2306-create-binary-tree-from-descriptions) |
@@ -37,6 +38,7 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Harshal006-rgb/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [1813-maximum-erasure-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/1813-maximum-erasure-value) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/Harshal006-rgb/LeetCode/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2634-minimum-common-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/2634-minimum-common-value) |
 | [2696-the-number-of-beautiful-subsets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2696-the-number-of-beautiful-subsets) |
@@ -164,6 +166,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [1813-maximum-erasure-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/1813-maximum-erasure-value) |
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
 | [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Harshal006-rgb/LeetCode/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [2833-count-zero-request-servers](https://github.com/Harshal006-rgb/LeetCode/tree/master/2833-count-zero-request-servers) |
