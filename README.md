@@ -26,6 +26,7 @@
 | [2195-time-needed-to-buy-tickets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2195-time-needed-to-buy-tickets) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/Harshal006-rgb/LeetCode/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
+| [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Harshal006-rgb/LeetCode/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [2538-minimum-cost-to-make-array-equal](https://github.com/Harshal006-rgb/LeetCode/tree/master/2538-minimum-cost-to-make-array-equal) |
 | [2634-minimum-common-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/2634-minimum-common-value) |
 | [2696-the-number-of-beautiful-subsets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2696-the-number-of-beautiful-subsets) |
@@ -87,6 +88,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/Harshal006-rgb/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/Harshal006-rgb/LeetCode/tree/master/1605-minimum-number-of-days-to-make-m-bouquets) |
 | [1675-magnetic-force-between-two-balls](https://github.com/Harshal006-rgb/LeetCode/tree/master/1675-magnetic-force-between-two-balls) |
+| [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Harshal006-rgb/LeetCode/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [2538-minimum-cost-to-make-array-equal](https://github.com/Harshal006-rgb/LeetCode/tree/master/2538-minimum-cost-to-make-array-equal) |
 | [2634-minimum-common-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/2634-minimum-common-value) |
 ## Greedy
@@ -157,11 +159,13 @@
 | ------- |
 | [0090-subsets-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/0090-subsets-ii) |
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
+| [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Harshal006-rgb/LeetCode/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
 ## Sliding Window
 |  |
 | ------- |
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
+| [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Harshal006-rgb/LeetCode/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [2833-count-zero-request-servers](https://github.com/Harshal006-rgb/LeetCode/tree/master/2833-count-zero-request-servers) |
 | [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
 | [3483-alternating-groups-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3483-alternating-groups-ii) |
