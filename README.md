@@ -39,6 +39,7 @@
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Harshal006-rgb/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Harshal006-rgb/LeetCode/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1813-maximum-erasure-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/1813-maximum-erasure-value) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/Harshal006-rgb/LeetCode/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2634-minimum-common-value](https://github.com/Harshal006-rgb/LeetCode/tree/master/2634-minimum-common-value) |
@@ -104,6 +105,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Harshal006-rgb/LeetCode/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2538-minimum-cost-to-make-array-equal](https://github.com/Harshal006-rgb/LeetCode/tree/master/2538-minimum-cost-to-make-array-equal) |
 ## Longest Increasing Subsequence
 |  |
@@ -162,6 +164,7 @@
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/0090-subsets-ii) |
+| [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Harshal006-rgb/LeetCode/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
 | [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Harshal006-rgb/LeetCode/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
@@ -192,6 +195,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Harshal006-rgb/LeetCode/tree/master/0043-multiply-strings) |
+| [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Harshal006-rgb/LeetCode/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 ## Memoization
 |  |
 | ------- |
