@@ -34,6 +34,7 @@
 | [2833-count-zero-request-servers](https://github.com/Harshal006-rgb/LeetCode/tree/master/2833-count-zero-request-servers) |
 | [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
 | [3483-alternating-groups-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3483-alternating-groups-ii) |
+| [3824-number-of-unique-xor-triplets-i](https://github.com/Harshal006-rgb/LeetCode/tree/master/3824-number-of-unique-xor-triplets-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -49,6 +50,7 @@
 | [0043-multiply-strings](https://github.com/Harshal006-rgb/LeetCode/tree/master/0043-multiply-strings) |
 | [0070-climbing-stairs](https://github.com/Harshal006-rgb/LeetCode/tree/master/0070-climbing-stairs) |
 | [2696-the-number-of-beautiful-subsets](https://github.com/Harshal006-rgb/LeetCode/tree/master/2696-the-number-of-beautiful-subsets) |
+| [3824-number-of-unique-xor-triplets-i](https://github.com/Harshal006-rgb/LeetCode/tree/master/3824-number-of-unique-xor-triplets-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -163,6 +165,7 @@
 | [2478-longest-nice-subarray](https://github.com/Harshal006-rgb/LeetCode/tree/master/2478-longest-nice-subarray) |
 | [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Harshal006-rgb/LeetCode/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [3380-shortest-subarray-with-or-at-least-k-ii](https://github.com/Harshal006-rgb/LeetCode/tree/master/3380-shortest-subarray-with-or-at-least-k-ii) |
+| [3824-number-of-unique-xor-triplets-i](https://github.com/Harshal006-rgb/LeetCode/tree/master/3824-number-of-unique-xor-triplets-i) |
 ## Sliding Window
 |  |
 | ------- |
